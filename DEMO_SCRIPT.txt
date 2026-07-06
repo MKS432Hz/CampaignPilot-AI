@@ -1,0 +1,14 @@
+[0:00 - Introduction]
+"Hello everyone. Today, I am excited to present CampaignPilot AI—an autonomous, multi-agent marketing assistant designed specifically for educational institutions to automate and secure their social media campaigns. Universities face a constant challenge in launching admission campaigns across multiple platforms like Instagram and LinkedIn. CampaignPilot AI streamlines this from a single prompt, researching trends, writing tailored copy, and generating graphic design specifications in seconds."
+
+[0:30 - Core Architecture]
+"Under the hood, CampaignPilot AI uses Google's Agent Development Kit 2.0 to orchestrate a secure, stateful workflow. When a request comes in, it passes through a strict Security Checkpoint. Next, the Marketing Orchestrator delegates tasks to specialized sub-agents: the Research Agent identifies keywords, the Content Writer drafts platform-specific post copies, and the Graphic Designer uses an MCP Server tool to fetch the exact visual aspect ratios and resolutions. Finally, a Campaign Parser structures everything into a unified campaign plan."
+
+[1:00 - Live Walkthrough]
+"Let's see it in action in our ADK Web Playground. We input a brief asking for a Computer Science admission campaign at Shobhit University for Instagram and LinkedIn. The orchestrator calls the sub-agents, structures the data, and then triggers a Human-in-the-Loop checkpoint. As a marketer, I can review the drafted text copy and layout specs directly. If I like it, I type 'approve', and the workflow automatically routes to the publishing simulator, creating mock post IDs and live preview URLs."
+
+[1:30 - Security & Guardrails]
+"Security is built-in at every level. The Security Checkpoint automatically scrubs phone numbers and emails to protect PII. It also blocks prompt injections like 'ignore previous instructions'. Most importantly, we implemented a custom advertising compliance filter. If a user attempts to generate campaigns for forbidden topics like gambling or cryptocurrency scams, the checkpoint flags a CRITICAL audit log and rejects the request instantly, protecting the university's brand."
+
+[1:50 - Impact & Conclusion]
+"By combining autonomous agent delegation, Model Context Protocol integration, and robust security guardrails, CampaignPilot AI reduces marketing production cycles from days to minutes while maintaining absolute human supervision and brand safety. Thank you!"
